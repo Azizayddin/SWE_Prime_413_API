@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+transformers
+torch
+pydantic
+pytest
+httpx
+opentelemetry-api<1.46
